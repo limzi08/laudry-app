@@ -61,7 +61,7 @@ Midtrans Snap · DomPDF · Laravel Excel · GitHub Actions · Docker · Railway
 ## Menjalankan di lokal
 
 ```bash
-git clone https://github.com/USERNAME/laundry-app.git
+git clone https://github.com/limzi08/laudry-app
 cd laundry-app
 composer install
 npm install
