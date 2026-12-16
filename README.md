@@ -21,7 +21,17 @@ admin/kasir mengelola order, pembayaran, dan laporan.
 
 ## Screenshot
 
-(Dashboard, form order, timeline status, invoice PDF, halaman bayar)
+<img width="952" height="475" alt="image" src="https://github.com/user-attachments/assets/a4f87e61-448e-4193-b243-8c53c6bbfa60" />
+<img width="959" height="478" alt="image" src="https://github.com/user-attachments/assets/67702aa5-9077-494d-b908-b69eb7c257cd" />
+<img width="959" height="476" alt="image" src="https://github.com/user-attachments/assets/a7a42676-1f8f-4a1f-b924-c4faf0dc7cfb" />
+<img width="959" height="476" alt="image" src="https://github.com/user-attachments/assets/9cb027b1-a36c-4efd-9623-265a20b727cd" />
+<img width="959" height="473" alt="image" src="https://github.com/user-attachments/assets/2b75295a-a192-4657-967f-64f8e4602f77" />
+
+
+
+
+
+
 
 ## Fitur
 
@@ -71,4 +81,3 @@ php artisan queue:listen
 ```bash
 php artisan test
 ```
-setiap ubah .env >> php artisan config:clear
