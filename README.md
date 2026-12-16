@@ -15,7 +15,6 @@ admin/kasir mengelola order, pembayaran, dan laporan.
 | Kasir | kasir@laundry.test | password |
 | Pelanggan | budi@laundry.test | password |
 
-> Data di situs demo hanya contoh dan dapat di-reset kapan saja.
 > Pembayaran memakai **Midtrans Sandbox** (tidak ada uang sungguhan).
 > Kartu uji: `4811 1111 1111 1114`, CVV `123`, OTP `112233`.
 
