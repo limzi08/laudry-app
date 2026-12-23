@@ -5,6 +5,7 @@ use App\Http\Controllers\Admin\ServiceController;
 use App\Http\Controllers\CustomerOrderController;
 use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\TrackingController;
+use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\PaymentController;
 use App\Http\Controllers\InvoiceController;
@@ -12,8 +13,10 @@ use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Admin\ReportController;
 
 Route::get('/', function () {
-    return view('welcome');
-});
+    return Auth::check()
+        ? redirect()->route('dashboard')
+        : redirect()->route('login');
+})->name('home');
 
 // Setelah login, arahkan sesuai role
 Route::get('/dashboard', function () {
@@ -60,7 +63,7 @@ Route::middleware(['auth', 'role:admin,cashier'])
         Route::patch('orders/{order}/advance', [AdminOrderController::class, 'advance'])->name('orders.advance');
         Route::post('orders/{order}/pay-cash', [AdminOrderController::class, 'payCash'])->name('orders.pay-cash');
         Route::get('orders/{order}/receipt', [InvoiceController::class, 'receipt'])->name('orders.receipt');
-                // Khusus admin: kasir tidak boleh melihat data keuangan
+        // Khusus admin: kasir tidak boleh melihat data keuangan
         Route::middleware('role:admin')->group(function () {
             Route::get('dashboard', DashboardController::class)->name('dashboard');
             Route::get('reports', [ReportController::class, 'index'])->name('reports.index');
