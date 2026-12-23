@@ -3,9 +3,9 @@
 Sistem manajemen laundry berbasis Laravel: pelanggan memesan dan melacak cucian,
 admin/kasir mengelola order, pembayaran, dan laporan.
 
-![Tests](https://github.com/--)
 
 **🔗 Demo:** --
+https://laudry-app-production.up.railway.app/
 
 ## Akun demo
 
